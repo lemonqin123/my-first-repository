@@ -25,3 +25,12 @@
 2. 创建 README.md 文件
 3. 理解 Repository 的概念
 4. 开始学习 Commit
+
+## Branch 学习记录
+
+我已经学会：
+
+- 什么是 Branch
+- main 是主分支
+- 如何创建新的分支
+- 如何在不同分支上独立修改项目
