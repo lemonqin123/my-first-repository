@@ -16,3 +16,12 @@
 - [ ] 学习 Commit
 - [ ] 学习 Branch
 - [ ] 学习 Pull Request
+
+## 今日学习记录
+
+今天我学会了：
+
+1. 创建 GitHub 仓库
+2. 创建 README.md 文件
+3. 理解 Repository 的概念
+4. 开始学习 Commit
